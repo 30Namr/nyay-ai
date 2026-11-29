@@ -1,0 +1,14 @@
+:root{--bg:#f6f7f9;--ink:#14213d;--ac:#1d4e89;--line:#cfd6e0}
+@media(prefers-color-scheme:dark){:root{--bg:#10151f;--ink:#e8ecf3;--ac:#6ea8ff;--line:#2a3447}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,"Noto Sans Devanagari","Nirmala UI",sans-serif}
+main{max-width:680px;margin:auto;padding:24px 16px}h1{margin:0}.sub{opacity:.75}
+form{display:grid;gap:14px}label{display:grid;gap:4px;font-weight:600}
+input,select,textarea{font:inherit;padding:10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit}
+button.go,button{padding:12px;border:0;border-radius:6px;background:var(--ac);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+button:disabled{opacity:.6}.out{margin-top:28px;border-top:2px solid var(--ac);padding-top:12px}
+pre{white-space:pre-wrap;font:inherit}.err{color:#c0392b}.note{opacity:.7;font-size:14px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.lang{display:flex;border:1px solid var(--ac);border-radius:6px;overflow:hidden}
+.lang button{background:transparent;color:var(--ac);border-radius:0;padding:6px 12px}
+.lang button[aria-pressed=true]{background:var(--ac);color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
